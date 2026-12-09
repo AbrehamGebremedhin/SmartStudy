@@ -2,6 +2,14 @@
 
 An AI-powered study companion built for Ethiopian high school students (grades 9–12) and EUEE exam preparation. SmartStudy generates curriculum-aligned MCQs, flashcards, and study notes, provides a real-time AI tutor chat, and motivates learners through a gamification system rooted in Ethiopian academic tradition.
 
+| Dashboard | Practice MCQs | Progress analytics |
+|---|---|---|
+| ![Dashboard](docs/screenshots/dashboard.png) | ![Practice MCQs](docs/screenshots/quiz.png) | ![Progress analytics](docs/screenshots/progress.png) |
+
+<sub>Screenshots use a demo student account and sample data.</sub>
+
+**Stack:** FastAPI · async SQLAlchemy · PostgreSQL · Milvus (RAG) · LangChain + DeepSeek · React + Vite (PWA). Designed and built solo by [Abreham Gebremedhin](https://contra.com/abreham_gebremedhin_bfiwny9q).
+
 System documentation: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)
 
 ---
